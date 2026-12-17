@@ -325,6 +325,16 @@
     }
     .card-logo img { width: 100%; height: 100%; object-fit: cover; }
 
+    /* Escudos que no son circulares: se muestran completos, sin recortar */
+    .card-logo img:is([src$="mpc.png"], [src$="mpjlo.jpg"], [src$="mpmamm.jpg"]) {
+      object-fit: contain;
+      padding: 6px;
+    }
+    .entity-logo-sm img:is([src$="mpc.png"], [src$="mpjlo.jpg"], [src$="mpmamm.jpg"]) {
+      object-fit: contain;
+      padding: 3px;
+    }
+
     .card-tipo {
       font-size: 10px;
       font-weight: 700;
